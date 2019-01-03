@@ -20,3 +20,11 @@
   - [手工安装- beat+logstash](http://blog.51cto.com/zero01/2079879)
   - [手工安装- logstash](https://www.cnblogs.com/onetwo/p/6059231.html)
   - [Docker安装](https://www.jianshu.com/p/a40c36beee63)
+#### 
+
+```
+# 切换 Docker 国内镜像
+curl -sSL https://get.daocloud.io/daotools/set_mirror.sh | sh -s http://ef017c13.m.daocloud.io
+# 启动 一个 es 实例
+docker run -d  -p 9200:9200 -v /opt/elasticsearch/data:/usr/share/elasticsearch/data --name elasticsearch elasticsearch
+```
