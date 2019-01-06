@@ -20,6 +20,8 @@
   - [手工安装- beat+logstash](http://blog.51cto.com/zero01/2079879)
   - [手工安装- logstash](https://www.cnblogs.com/onetwo/p/6059231.html)
   - [Docker安装](https://www.jianshu.com/p/a40c36beee63)
+    - [Docker 官网安装ES](https://www.elastic.co/guide/en/elasticsearch/reference/current/docker.html)
+    - [Docker 官网安装Kibana](https://docs.docker.com/samples/library/kibana/)
 #### 
 
 ```
