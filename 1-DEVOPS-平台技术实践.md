@@ -5,6 +5,22 @@
 - ELK 基础
 
 ## Docker 基础
+### 基本概念
+- 虚拟化技术
+- docker & k8s
+- 镜像 & 容器
+### 环境准备
+- CentOS 7 安装 docker
+```
+# 参考： https://www.cnblogs.com/yufeng218/p/8370670.html
+wget https://download.docker.com/linux/centos/7/x86_64/stable/Packages/docker-ce-18.06.0.ce-3.el7.x86_64.rpm 
+yum-config-manager     --add-repo     https://download.docker.com/linux/centos/docker-ce.repo
+yum list docker-ce --showduplicates | sort -r 
+yum install docker-ce-18.03.0.ce 
+systemctl status docker 
+systemctl start docker 
+
+```
 
 ## Grafana 基础
 
