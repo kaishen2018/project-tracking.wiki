@@ -105,11 +105,28 @@ docker run --rm -p 8080:8080 pgbi/kong-dashboard start --help
     - [Docker 官网安装Kibana](https://docs.docker.com/samples/library/kibana/)
 #### 
 
+- 1 准备网络
 ```
-# 切换 Docker 国内镜像
+docker network create elasticsearch-net
+```
+- 2 切换 Docker 国内镜像
+```
 curl -sSL https://get.daocloud.io/daotools/set_mirror.sh | sh -s http://ef017c13.m.daocloud.io
-# 启动 一个 es 实例
-docker run -d  -p 9200:9200 -v /opt/elasticsearch/data:/usr/share/elasticsearch/data --name elasticsearch elasticsearch
-# 启动 kibana 实例
-docker run -it -d -e ELASTICSEARCH_URL=http://127.0.0.1:9200 --name kibana -p 5601:5601 kibana:6.5.4
+```
+
+- 3 启动 一个 es 实例
+```
+docker run -d \
+--network elasticsearch-net \
+-p 9200:9200 \
+-v /opt/elasticsearch/data:/usr/share/elasticsearch/data \
+--name elasticsearch elasticsearch:6.5.4
+```
+- 4 启动 kibana 实例
+```
+docker run -d \
+--network elasticsearch-net \
+-e ELASTICSEARCH_URL=http://elasticsearch:9200 \
+--name kibana \
+-p 5601:5601 kibana:6.5.4
 ```
