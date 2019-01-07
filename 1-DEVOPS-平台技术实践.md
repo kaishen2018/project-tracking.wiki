@@ -22,6 +22,71 @@ systemctl start docker
 
 ```
 
+
+### 软件安装
+#### [Kong API Gateway](https://docs.konghq.com/install/docker/?_ga=2.232610207.1458631641.1546826269-1358566906.1530844328)
+- 1 准备网络
+```
+docker network create kong-net
+```
+- 2 准备 postgres 数据库
+
+```
+docker run -d --name kong-database \
+               --network=kong-net \
+               -p 5432:5432 \
+               -e "POSTGRES_USER=kong" \
+               -e "POSTGRES_DB=kong" \
+               postgres:9.6
+```
+
+- 3 初始化 DB
+```
+docker run --rm \
+     --network=kong-net \
+     -e "KONG_DATABASE=postgres" \
+     -e "KONG_PG_HOST=kong-database" \
+     -e "KONG_CASSANDRA_CONTACT_POINTS=kong-database" \
+     kong:latest kong migrations up
+```
+- 4 启动 KONG ADMIN (注意对外的端口号，我改成了80）
+```
+docker run -d --name kong \
+     --network=kong-net \
+     -e "KONG_DATABASE=postgres" \
+     -e "KONG_PG_HOST=kong-database" \
+     -e "KONG_CASSANDRA_CONTACT_POINTS=kong-database" \
+     -e "KONG_PROXY_ACCESS_LOG=/dev/stdout" \
+     -e "KONG_ADMIN_ACCESS_LOG=/dev/stdout" \
+     -e "KONG_PROXY_ERROR_LOG=/dev/stderr" \
+     -e "KONG_ADMIN_ERROR_LOG=/dev/stderr" \
+     -e "KONG_ADMIN_LISTEN=0.0.0.0:8001, 0.0.0.0:8444 ssl" \
+     -p 80:8000 \
+     -p 8443:8443 \
+     -p 8001:8001 \
+     -p 8444:8444 \
+     kong:latest
+```
+- 5 测试 KONG ADMIN
+```
+curl -i http://localhost:8001/
+```
+- 6 启动 kong-dashboard [参考](https://github.com/PGBI/kong-dashboard)
+```
+# Start Kong Dashboard
+docker run --rm -p 8080:8080 pgbi/kong-dashboard start --kong-url http://kong:8001
+
+# Start Kong Dashboard on a custom port
+docker run --rm -p [port]:8080 pgbi/kong-dashboard start --kong-url http://kong:8001
+
+# Start Kong Dashboard with basic auth
+docker run --rm -p 8080:8080 pgbi/kong-dashboard start \
+  --kong-url http://kong:8001
+  --basic-auth user1=password1 user2=password2
+
+# See full list of start options
+docker run --rm -p 8080:8080 pgbi/kong-dashboard start --help
+```
 ## Grafana 基础
 
 ## ELK 基础
