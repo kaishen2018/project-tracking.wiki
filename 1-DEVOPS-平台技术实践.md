@@ -97,6 +97,7 @@ docker run --rm -p 8080:8080 pgbi/kong-dashboard start --help
 - Kibana
 ### 安装
 - [ELK 工作原理](https://www.cnblogs.com/aresxin/p/8035137.html)
+- [Elasticsearch权威指南（中文版）](https://es.xiaoleilu.com/010_Intro/25_Tutorial_Indexing.html)
 - ELK 基本安装
   - [手工安装- beat+logstash](http://blog.51cto.com/zero01/2079879)
   - [手工安装- logstash](https://www.cnblogs.com/onetwo/p/6059231.html)
