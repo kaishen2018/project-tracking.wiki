@@ -87,7 +87,6 @@ docker run --rm -p 8080:8080 pgbi/kong-dashboard start \
 # See full list of start options
 docker run --rm -p 8080:8080 pgbi/kong-dashboard start --help
 ```
-## Grafana 基础
 
 ## ELK 基础
 ### 基础概念
@@ -131,3 +130,16 @@ docker run -d \
 --name kibana \
 -p 5601:5601 kibana:6.5.4
 ```
+
+
+## Grafana 基础
+### 基础知识
+- grafana
+### 安装
+- docker 安装 （加入现有的一个网络 elasticsearch-net，方便调试）
+```
+docker run -d --name grafana --network "elasticsearch-net"  --volume "/opt/grafana/data:/var/lib/grafana" -p 3000:3000 grafana/grafana:5.4.0
+```
+### 实践
+- [5分钟搭建网站实时分析：Grafana+日志服务实战](https://yq.aliyun.com/articles/227006)
+
