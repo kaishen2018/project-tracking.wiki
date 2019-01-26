@@ -148,4 +148,5 @@ docker run -d --name grafana \
 ```
 ### 实践
 - [5分钟搭建网站实时分析：Grafana+日志服务实战](https://yq.aliyun.com/articles/227006)
+- [grafana 更多实例]（https://grafana.com/dashboards?panelType=graph）
 
