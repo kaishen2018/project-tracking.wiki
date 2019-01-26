@@ -137,6 +137,7 @@ docker run -d \
 - grafana 
   - [官方](http://docs.grafana.org/)
   - [grafana vs kibana](https://blog.csdn.net/mao_mao37/article/details/78528313)
+  - [Grafana和Kibana是写给程序员最美的情诗！](https://blog.csdn.net/BtB5e6Nsu1g511Eg5XEg/article/details/79060825)
 ### 安装
 - docker 安装 （加入现有的一个网络 elasticsearch-net，方便调试）
 ```
