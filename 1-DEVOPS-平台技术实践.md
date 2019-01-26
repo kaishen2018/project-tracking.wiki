@@ -151,5 +151,5 @@ docker run -d --name grafana \
 - [grafana 更多实例]（https://grafana.com/dashboards?panelType=graph）
 
 ## 帮助指令
-- 将正在运行的容器加入同一个网络，使各容器在内部可见,[参考](https://docs.docker.com/engine/reference/commandline/network_connect/)
+- 将正在运行的容器加入同一个网络，使各容器在内部可见,[参考](https://docs.docker.com/engine/reference/commandline/network_connect/)  
 `docker network connect elasticsearch-net phpmyadmin_sbux`
