@@ -149,6 +149,8 @@ docker run -d --name grafana \
 ### 实践
 - [5分钟搭建网站实时分析：Grafana+日志服务实战](https://yq.aliyun.com/articles/227006)
 - [grafana 更多实例]（https://grafana.com/dashboards?panelType=graph）
+- [使用StatsD, Graphite, Grafana, Kamon搭建可用于JVM项目的可视化性能监控系统](https://www.cnblogs.com/princessd8251/articles/6242739.html)
+- [使用Kibana 分析Nginx 日志并在 Dashboard上展示](https://www.cnblogs.com/hanyifeng/p/5860731.html)
 
 ## 帮助指令
 - 将正在运行的容器加入同一个网络，使各容器在内部可见,[参考](https://docs.docker.com/engine/reference/commandline/network_connect/)  
