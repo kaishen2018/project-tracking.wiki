@@ -9,4 +9,5 @@
 ## 速递
 - [KONG Admin](http://kong-admin.irain.top)
 - [禅道](http://zentao.irain.top)
+- [STK_Zabbix](http://kong-admin.irain.top:3000/zabbix/zabbix.php?action=dashboard.view)
 - [Server list](server)
