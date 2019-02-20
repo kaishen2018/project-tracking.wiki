@@ -9,3 +9,4 @@
 ## 速递
 - [KONG Admin](http://kong-admin.irain.top)
 - [禅道](http://zentao.irain.top)
+- [Server list](server)
