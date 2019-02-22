@@ -1,6 +1,7 @@
 # 项目跟踪
 ## 在线教育
 - [katacoda 在线交互学习平台](https://www.katacoda.com/)
+> 在线练习 tensorflow/ nodejs/ docker/ jenkins/ k8s /java ...... 等
 
 ## 技术实践
 - [ ] DEVOPS 自动化部署运维平台
