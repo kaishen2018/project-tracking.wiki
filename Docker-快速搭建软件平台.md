@@ -16,6 +16,9 @@ docker run -p 61616:61616 -p 8161:8161 -p 5672:5672 -p 61613:61613 -p 1883:1883 
            rmohr/activemq
 ```
 
+查看WEB管理页面：
+浏览器输入http://127.0.0.1:8161/，点击Manage ActiveMQ broker使用默认账号/密码：admin/admin进入查看
+
 ## kafka
 - [KAFKA 测试/开发环境快速构建](https://www.jianshu.com/p/daea2db9cceb)
 - [kafka 镜像](https://hub.docker.com/r/landoop/fast-data-dev/)
