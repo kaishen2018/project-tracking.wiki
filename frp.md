@@ -60,5 +60,43 @@ WantedBy=multi-user.target
 
 ## 配置新的服务地址
 - 目前服务器上增加 服务器地址+自定义域名
+```
+xxx@xxx:/opt/frp/frp_0.24.1_linux_amd64$ cat frpc.ini 
+[common]
+server_addr = 101.132.171.217
+server_port = 7000
+
+[ssh]
+type = tcp
+local_ip = 127.0.0.1
+local_port = 22
+remote_port = 12000
+
+[web]
+type = http
+local_ip=172.16.97.139
+local_port = 8085
+custom_domains = zabbix.irain.top
+
+[nas]                                                                                                                                                                                                                    
+type = http                                                                                                                                                                                                              
+local_ip=172.16.98.166                                                                                                                                                                                                  
+local_port = 5601                                                                                                                                                                                                          
+custom_domains = kibana.irain.top
+
+[temp]                                                                                                                                                                                                                     
+type = http
+local_ip=172.16.97.139
+local_port = 8085
+custom_domains = temp.irain.top
+
+[inteligeo]                                                                                                                                                                                                                     
+type = http
+local_ip=172.16.98.194
+local_port = 8087
+custom_domains = intelli.irain.top
+
+```
 - 在 KONG 上配置指定的 service/router
+
 - 配置DNS域名解析
