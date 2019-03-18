@@ -2,7 +2,6 @@
 - [frp 穿透教程](https://diannaobos.com/category-7.html)
 - [frp 源码](https://github.com/fatedier/frp)
 
-
 ###  centos 7 安装
 #### 1. 下载最新安装包
 ```
@@ -59,4 +58,7 @@ WantedBy=multi-user.target
 ```
 
 
-
+## 配置新的服务地址
+- 目前服务器上增加 服务器地址+自定义域名
+- 在 KONG 上配置指定的 service/router
+- 配置DNS域名解析
