@@ -1,5 +1,5 @@
 - [《凤凰项目—一个IT运维的传奇故事》整理](https://www.jianshu.com/p/858a9c3c914f)
 - [凤凰项目](http://ijyun.github.io/2016/04/23/phoenix-project.html)
 - [DevOps 漫谈:从作坊到工厂的寓言故事](https://riboseyim.github.io/2018/04/10/DevOps-Phoenix/)
-- [DEVOPS实践指南]()
+- [DEVOPS实践指南](https://github.com/kaishen2018/project-tracking/issues/1)
 - [微服务理论基础-康威定律](https://yq.aliyun.com/articles/8611)
