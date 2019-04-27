@@ -1,3 +1,4 @@
 - [Home](https://github.com/kaishen2018/project-tracking/wiki/)
+- [DEVOPS理论学习](https://github.com/kaishen2018/project-tracking/wiki/DEVOPS-%E5%AD%A6%E4%B9%A0)
 - [DEVOPS实践](https://github.com/kaishen2018/project-tracking/wiki/1-DEVOPS-%E5%B9%B3%E5%8F%B0%E6%8A%80%E6%9C%AF%E5%AE%9E%E8%B7%B5)
 - [内网穿透 frp](https://github.com/kaishen2018/project-tracking/wiki/frp)
