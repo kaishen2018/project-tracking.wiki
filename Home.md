@@ -16,6 +16,11 @@
 - [ ] StrongLoop/NodeJS 快速构建产品
 - [ ] SpringData/JAVA 大数据处理
 - [ ] Spark ML/ Python 人工智能
+- [ ] 在线BI 分析工具集成
+  - [在线 BI 工具 - superset](https://github.com/apache/incubator-superset/blob/master/README.md)
+  - [超大规模分布式数据库-Druid DB](https://github.com/apache/incubator-druid/)
+  - [OLDP Kylin](https://github.com/apache/kylin)
+
 
 ## 速递
 - [KONG Admin](http://kong-admin.irain.top)
