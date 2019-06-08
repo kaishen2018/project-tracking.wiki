@@ -21,6 +21,10 @@ systemctl status docker
 systemctl start docker 
 
 ```
+**NOTE: 修改国内 docker register mirrors**
+```
+echo '{"registry-mirrors": ["http://ef017c13.m.daocloud.io"]}' >> /etc/docker/daemon.json 
+```
 
 
 ### 软件安装
