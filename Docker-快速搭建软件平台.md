@@ -30,3 +30,13 @@ docker run -d -p 12181:2181 -p 13030:3030 -p 8081-8083:8081-8083 \
            --net kong-net -e USERNAME=admin -e PASSWORD=admin\
            --name kafka-zk-ui landoop/fast-data-dev
 ```
+## WordPress CMS 建站平台
+- [参考](https://www.jianshu.com/p/cdd94d6c2d68)
+### 安装 MYSQL
+```
+
+```
+### 安装 WordPress
+```
+
+```
