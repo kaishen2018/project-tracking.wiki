@@ -34,9 +34,28 @@ docker run -d -p 12181:2181 -p 13030:3030 -p 8081-8083:8081-8083 \
 - [参考](https://www.jianshu.com/p/cdd94d6c2d68)
 ### 安装 MYSQL
 ```
+docker run -d --network=kong-net --restart on-failure:5 -p 3306:3306   \
+ -v "/data/mysql-data-5.7":"/var/lib/mysql"  -e MYSQL_ROOT_PASSWORD="ALIYUN_123"  --name mysql mysql:5.7    
 
+docker run -d -p 18080:80 --network=kong-net\
+                    -e PMA_HOST=mysql \
+                    -e PMA_PORT=3306 \
+                    -e PMA_USER=root \
+                    -e PMA_PASSWORD=ALIYUN_123 \
+                    phpmyadmin/phpmyadmin
+# 其它方式
+docker run --rm --name myadmin -d --network=kong-net --link mysql:mysql -p 28080:80 phpmyadmin/phpmyadmin
 ```
 ### 安装 WordPress
 ```
-
+docker run -d --rm \
+    --name wordpress \
+    --network=kong-net -p 18080:80 \
+    -e WORDPRESS_DB_HOST=mysql \
+    -e WORDPRESS_DB_USER=root \
+    -e WORDPRESS_DB_PASSWORD="ALIYUN_123" \
+    -e WORDPRESS_DB_NAME=wordpress \
+    -e WORDPRESS_DEBUG=1 \
+    -v /data/wordpress-html:/var/www/html \
+    wordpress:5.0.3-apache 
 ```
